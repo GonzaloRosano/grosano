@@ -1,17 +1,8 @@
 <div align="center">
 
-# grosano
-
-**Portfolio personal de Gonzalo Rosano, desarrollador frontend.**
+<img src="docs/banner.es.png" alt="grosano" width="100%">
 
 [**grosano.vercel.app**](https://grosano.vercel.app)
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
-![Licencia](https://img.shields.io/badge/Licencia-MIT-ff0066?style=flat-square)
 
 [English](README.md) · [Español](README.es.md)
 
